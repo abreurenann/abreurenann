@@ -1,82 +1,76 @@
-<!-- Banner com saudação -->
-<p>
-<h1>👋 Olá, eu sou o Renan!</h1>
+#
+
+**Engenheiro de Software Fullstack & Backend** focado em **Node.js, NestJS, TypeScript, React e PostgreSQL**.
+
+Construo APIs REST, aplicações web e automações com foco em código limpo, arquitetura sustentável e entregas consistentes em produção.
+
+---
+
+### 👨‍💻 Sobre mim
+
+- 💼 **+1,5 ano de experiência em produção** como desenvolvedor fullstack/backend (Node.js, NestJS, TypeScript, React, PostgreSQL, MongoDB, Docker e testes automatizados)
+- 🏥 **Atuação atual com dados de saúde pública (CAPS · Rio Pomba/MG):** digitalização de fluxos pré-RAAS/BPA, estruturação de dados do SUS e conformidade com a **LGPD**
+- 🎓 **Graduando em Ciência da Computação** pelo IF Sudeste MG (Campus Rio Pomba)
+- 🤝 Trabalho no dia a dia com **Scrum/Kanban**, **Clean Code**, **SOLID**, **Design Patterns**, comunicação clara e colaboração próxima com o time
+
+---
+
+### 🛠️ Stack Principal
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,ts,nestjs,react,nextjs,postgres,mongodb,docker&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,ts,nestjs,react,nextjs,postgres,mongodb,docker&theme=light" />
+  <img alt="Stack principal: Node.js, TypeScript, NestJS, React, Next.js, PostgreSQL, MongoDB e Docker" src="https://skillicons.dev/icons?i=nodejs,ts,nestjs,react,nextjs,postgres,mongodb,docker&theme=dark" />
+</picture>
+
+### ⚙️ Outras Tecnologias & Ferramentas
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,py,aws,gcp,git,postman&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,py,aws,gcp,git,postman&theme=light" />
+  <img alt="Outras tecnologias: Java, Spring, Python, AWS, GCP, Git e Postman" src="https://skillicons.dev/icons?i=java,spring,py,aws,gcp,git,postman&theme=dark" />
+</picture>
+
+---
+
+### 📌 Em destaque & Construindo agora
+
+| Projeto / Frente | Descrição |
+| :--- | :--- |
+| **[clone-tabnews-ia](https://github.com/abreurenann/clone-tabnews-ia)** | Implementação do TabNews (`curso.dev`) explorando desenvolvimento assistido por agentes de IA |
+| **[abreurenann-tabnews](https://github.com/abreurenann/abreurenann-tabnews)** | Implementação fullstack do TabNews (`curso.dev`) em JavaScript |
+| **TCC · Ciência de Dados no CAPS (SUS)** | Digitalização de formulários ambulatoriais (RAAS/BPA) e análise de dados de saúde sob a LGPD |
+
+---
+
+### 🌱 Foco atual
+
+- Arquitetura backend escalável (**Node.js / NestJS**, **PostgreSQL**, **Docker** e testes)
+- **IA Aplicada** ao desenvolvimento de software, fluxos com agentes e automação
+- Fundamentos sólidos de Engenharia de Software e Ciência de Dados
+
+---
+
+### 🌐 Contato
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/renan-gomes-de-abreu/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:renan.breu04@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
+  <a href="https://instagram.com/abreurenann" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
 </p>
 
-Estar cercado de pessoas e projetos inspiradores me ajuda a manter o foco, a motivação e a evolução constante. Valorizo o processo tanto quanto o resultado — seja resolvendo um bug teimoso, aprendendo algo novo ou colaborando em algo desafiador com a equipe. O ambiente que estamos inseridos determina nosso comportamento.
-
-Acredito em mirar alto, mas com leveza e flexibilidade.
-
-
-- **Metodologias ágeis**: Scrum e Kanban
-- **Foco em qualidade e entregas constantes**
-
-Além de hardskills, valorizo softskills tais como **comunicação clara**, **colaboração efetiva**.
+Aberto a oportunidades **Júnior (Backend / Fullstack)**, troca de ideias técnicas e novos projetos.
 
 ---
 
-- 🎓 Bacharel em **Ciência da Computação** pelo Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais Campus Rio Pomba
-- 📈 Clean Code, SOLID e boas arquiteturas
-- 🧪 Resiliente, sempre em busca de soluções elegantes
-
----
-
-## 🛠️ Tecnologias que utilizo
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="google cloud logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  </div>
-
-### ⚙️ Ferramentas & Boas Práticas
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Clean Code](https://img.shields.io/badge/Clean_Code-black?style=for-the-badge&logo=code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Design Patterns](https://img.shields.io/badge/Design%20Patterns-4B0082?style=for-the-badge&logo=pattern&logoColor=white)
-
-
----
-
-## 🌱 Em constante evolução
-
-
-
----
-
-## 🌐 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abreurenann)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/abreurenann)
-[![Email](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:renan.breu04@gmail.com)
-
-<br>
-
-Me chama para trocar ideias, colaborar ou discutir tecnologia — sempre aberto a novas conexões.
-
-
----
-<br>
-
-![Pac-Man Contribution Graph](https://github.com/abreurenann/abreurenann/raw/output/pacman-contribution-graph.svg)
-
-
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abreurenann/abreurenann/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abreurenann/abreurenann/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/abreurenann/abreurenann/output/pacman-contribution-graph.svg" />
+</picture>
