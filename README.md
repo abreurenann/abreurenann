@@ -1,62 +1,24 @@
-<!-- Banner Topo -->
+<!-- Hero Banner (SVG próprio com paleta azul-marinho e ciano) -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E3A8A,100:0284C7&height=215&section=header&text=Renan%20Abreu&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Engenheiro%20de%20Software%20%7C%20Fullstack&descAlignY=63&descSize=18&animation=fadeIn" alt="Banner Renan Abreu" />
+  <img width="100%" src="./assets/hero-banner.svg" alt="Renan Abreu — Engenheiro de Software | Fullstack" />
 </p>
 
-<!-- Contato & Identidade (Paleta do Banner) -->
+<!-- Contato (sem Instagram, na mesma paleta do banner) -->
 <p align="center">
   <a href="https://www.linkedin.com/in/renan-gomes-de-abreu/" target="_blank">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin-white&logoColor=white&labelColor=0F172A" alt="LinkedIn" />
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin-white&logoColor=white&labelColor=0B1221" alt="LinkedIn" />
   </a>
   <a href="mailto:renan.breu04@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-0284C7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="E-mail" />
+    <img src="https://img.shields.io/badge/E--mail-0284C7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1221" alt="E-mail" />
   </a>
-  <img src="https://img.shields.io/badge/Rio%20Pomba%20%C2%B7%20MG-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Rio Pomba MG" />
 </p>
 
+<!-- Bento Grid: Sobre mim, Trajetória e Engenharia (mesmo fundo do banner) -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-IF%20Sudeste%20MG-0284C7?style=for-the-badge&labelColor=0F172A" alt="Ciência da Computação IF Sudeste MG" />
-  <img src="https://img.shields.io/badge/Experi%C3%AAncia-%2B1%2C5%20ano%20em%20Produ%C3%A7%C3%A3o-0284C7?style=for-the-badge&labelColor=0F172A" alt="Experiência em Produção" />
+  <img width="100%" src="./assets/profile-bento.svg" alt="Sobre Renan Abreu — Trajetória, Formação e Engenharia" />
 </p>
 
-<!-- Divisória Degradê -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0284C7,100:0D1117&height=3" alt="Divisória" />
-</p>
-
-## Sobre mim
-
-Desenvolvedor focado na construção de **APIs REST**, **aplicações web** e **soluções orientadas a dados**, com atenção especial à qualidade de código, arquitetura sustentável e entregas consistentes em produção. Valorizo a comunicação clara, o trabalho colaborativo e a evolução contínua tanto no aspecto técnico quanto nos processos de equipe.
-
-<table width="100%">
-  <tr>
-    <td width="52%" valign="top">
-      <h4>Trajetória &amp; Formação</h4>
-      <ul>
-        <li><strong>Experiência Profissional:</strong> mais de 1 ano e meio em produção no desenvolvimento fullstack e backend com <strong>Node.js, NestJS, TypeScript, React, PostgreSQL, MongoDB, Docker</strong> e testes automatizados.</li>
-        <li><strong>Atuação Atual:</strong> estagiário no <strong>CAPS (Prefeitura Municipal de Rio Pomba/MG)</strong>, atuando na digitalização de registros ambulatoriais do SUS (RAAS/BPA), estruturação de dados e conformidade com a <strong>LGPD</strong>.</li>
-        <li><strong>Formação Acadêmica:</strong> graduando em <strong>Ciência da Computação</strong> pelo <strong>IF Sudeste MG</strong> (Campus Rio Pomba).</li>
-      </ul>
-    </td>
-    <td width="48%" valign="top">
-      <h4>Engenharia &amp; Boas Práticas</h4>
-      <p>
-        <img src="https://img.shields.io/badge/Clean%20Code-0F172A?style=for-the-badge&logo=codacy&logoColor=38BDF8" alt="Clean Code" />
-        <img src="https://img.shields.io/badge/SOLID%20%26%20Design%20Patterns-0F172A?style=for-the-badge&logo=diagramsdotnet&logoColor=38BDF8" alt="SOLID e Design Patterns" />
-        <img src="https://img.shields.io/badge/APIs%20RESTful-0F172A?style=for-the-badge&logo=openapiinitiative&logoColor=38BDF8" alt="APIs RESTful" />
-        <img src="https://img.shields.io/badge/Testes%20Automatizados-0F172A?style=for-the-badge&logo=jest&logoColor=38BDF8" alt="Testes Automatizados" />
-        <img src="https://img.shields.io/badge/Scrum%20%26%20Kanban-0F172A?style=for-the-badge&logo=jira&logoColor=38BDF8" alt="Scrum e Kanban" />
-        <img src="https://img.shields.io/badge/LGPD%20%26%20Dados%20SUS-0F172A?style=for-the-badge&logo=owasp&logoColor=38BDF8" alt="LGPD e Dados SUS" />
-      </p>
-      <sub>Foco em código legível, arquitetura modular, automação e entregas previsíveis em ambiente ágil.</sub>
-    </td>
-  </tr>
-</table>
-
-<!-- Divisória Degradê -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0284C7,100:0D1117&height=3" alt="Divisória" />
-</p>
+<br />
 
 ## Stack & Ferramentas
 
@@ -106,32 +68,11 @@ Desenvolvedor focado na construção de **APIs REST**, **aplicações web** e **
   </tr>
 </table>
 
-<!-- Divisória Degradê -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0284C7,100:0D1117&height=3" alt="Divisória" />
-</p>
+<br />
 
-## Experiência & Projetos em Destaque
+## Projetos em Destaque
 
 <table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Desenvolvimento Fullstack &amp; Backend</h4>
-      <sub>+1,5 ano em produção</sub>
-      <p>Construção de APIs REST, aplicações web, modelagem de bancos relacionais e NoSQL, containerização com Docker e suítes de testes em ambiente colaborativo.</p>
-      <p>
-        <code>Node.js</code> <code>NestJS</code> <code>TypeScript</code> <code>React</code> <code>PostgreSQL</code> <code>MongoDB</code> <code>Docker</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Dados de Saúde Pública · CAPS / SUS</h4>
-      <sub>Atuação atual &amp; TCC</sub>
-      <p>Digitalização de formulários ambulatoriais pré-RAAS/BPA, estruturação de bases de dados da rede pública de saúde e governança orientada à LGPD.</p>
-      <p>
-        <code>Ciência de Dados</code> <code>SQL</code> <code>Python</code> <code>LGPD</code> <code>SUS</code>
-      </p>
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>clone-tabnews-ia</h4>
@@ -141,7 +82,7 @@ Desenvolvedor focado na construção de **APIs REST**, **aplicações web** e **
         <code>IA Aplicada</code> <code>Agentes</code> <code>Web</code>
       </p>
       <a href="https://github.com/abreurenann/clone-tabnews-ia" target="_blank">
-        <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-0284C7?style=flat-square&logo=github&logoColor=white" alt="Ver clone-tabnews-ia" />
+        <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-0284C7?style=flat-square&logo=github&logoColor=white&labelColor=0B1221" alt="Ver clone-tabnews-ia" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -152,13 +93,15 @@ Desenvolvedor focado na construção de **APIs REST**, **aplicações web** e **
         <code>JavaScript</code> <code>Next.js</code> <code>Fullstack</code>
       </p>
       <a href="https://github.com/abreurenann/abreurenann-tabnews" target="_blank">
-        <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-0284C7?style=flat-square&logo=github&logoColor=white" alt="Ver abreurenann-tabnews" />
+        <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-0284C7?style=flat-square&logo=github&logoColor=white&labelColor=0B1221" alt="Ver abreurenann-tabnews" />
       </a>
     </td>
   </tr>
 </table>
 
-<!-- Banner Rodapé -->
+<br />
+
+<!-- Rodapé SVG na mesma paleta -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,55:1E3A8A,100:0D1117&height=115&section=footer&text=Construindo%20software%20confi%C3%A1vel%2C%20escal%C3%A1vel%20e%20orientado%20a%20dados&fontSize=15&fontColor=E0F2FE&fontAlignY=74" alt="Rodapé Renan Abreu" />
+  <img width="100%" src="./assets/footer-banner.svg" alt="Renan Abreu — Engenheiro de Software | Fullstack" />
 </p>
