@@ -1,8 +1,3 @@
-<!-- Banner Topo -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E3A8A,100:0284C7&height=215&section=header&text=Renan%20Abreu&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Engenheiro%20de%20Software%20%7C%20Fullstack&descAlignY=63&descSize=18&animation=fadeIn" alt="Banner Renan Abreu" />
-</p>
-
 <!-- Contato & Identidade (Paleta do Banner) -->
 <p align="center">
   <a href="https://www.linkedin.com/in/renan-gomes-de-abreu/" target="_blank">
