@@ -19,8 +19,6 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0284C7,100:0D1117&height=3" alt="Divisória" />
 </p>
 
-Além de hardskills, valorizo softskills tais como comunicação clara, colaboração efetiva, o processo tanto quanto o resultado — seja resolvendo um bug teimoso, aprendendo algo novo ou colaborando em algo desafiador com a equipe.
-
 <table width="100%">
   <tr>
     <td width="52%" valign="top">
