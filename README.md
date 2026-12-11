@@ -11,12 +11,7 @@
   <a href="mailto:renan.breu04@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-0284C7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="E-mail" />
   </a>
-  <img src="https://img.shields.io/badge/Rio%20Pomba%20%C2%B7%20MG-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Rio Pomba MG" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-IF%20Sudeste%20MG-0284C7?style=for-the-badge&labelColor=0F172A" alt="Ciência da Computação IF Sudeste MG" />
-  <img src="https://img.shields.io/badge/Experi%C3%AAncia-%2B1%2C5%20ano%20em%20Produ%C3%A7%C3%A3o-0284C7?style=for-the-badge&labelColor=0F172A" alt="Experiência em Produção" />
 </p>
 
 <!-- Divisória Degradê -->
@@ -26,16 +21,16 @@
 
 ## Sobre mim
 
-Desenvolvedor focado na construção de **APIs REST**, **aplicações web** e **soluções orientadas a dados**, com atenção especial à qualidade de código, arquitetura sustentável e entregas consistentes em produção. Valorizo a comunicação clara, o trabalho colaborativo e a evolução contínua tanto no aspecto técnico quanto nos processos de equipe.
+Desenvolvedor focado na construção de **APIs REST**, **aplicações web** e **soluções orientadas a dados**, com atenção especial à qualidade de código, arquitetura sustentável e entregas consistentes. Valorizo a comunicação clara, o trabalho colaborativo e a evolução contínua tanto no aspecto técnico quanto nos processos de equipe.
 
 <table width="100%">
   <tr>
     <td width="52%" valign="top">
       <h4>Trajetória &amp; Formação</h4>
       <ul>
-        <li><strong>Experiência Profissional:</strong> mais de 1 ano e meio em produção no desenvolvimento fullstack e backend com <strong>Node.js, NestJS, TypeScript, React, PostgreSQL, MongoDB, Docker</strong> e testes automatizados.</li>
-        <li><strong>Atuação Atual:</strong> estagiário no <strong>CAPS (Prefeitura Municipal de Rio Pomba/MG)</strong>, atuando na digitalização de registros ambulatoriais do SUS (RAAS/BPA), estruturação de dados e conformidade com a <strong>LGPD</strong>.</li>
-        <li><strong>Formação Acadêmica:</strong> graduando em <strong>Ciência da Computação</strong> pelo <strong>IF Sudeste MG</strong> (Campus Rio Pomba).</li>
+        <li><strong>Experiência Profissional:</strong> desenvolvimento fullstack com <strong>Node.js, NestJS, TypeScript, React, PostgreSQL, MongoDB, Docker</strong> e testes automatizados.</li>
+        <li><strong>Atuação Atual:</strong> estágio no <strong>CAPS</strong>, atuando na estruturação e modelagem de dados ambulatoriais do <strong>SUS (RAAS/BPA)</strong> com foco em governança e conformidade com a <strong>LGPD</strong>.</li>
+        <li><strong>Formação Acadêmica:</strong> graduando em <strong>Ciência da Computação</strong> pelo <strong>IF Sudeste MG</strong>.</li>
       </ul>
     </td>
     <td width="48%" valign="top">
@@ -116,8 +111,8 @@ Desenvolvedor focado na construção de **APIs REST**, **aplicações web** e **
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>Desenvolvimento Fullstack &amp; Backend</h4>
-      <sub>+1,5 ano em produção</sub>
+      <h4>Desenvolvimento Fullstack</h4>
+      <sub>Experiência profissional</sub>
       <p>Construção de APIs REST, aplicações web, modelagem de bancos relacionais e NoSQL, containerização com Docker e suítes de testes em ambiente colaborativo.</p>
       <p>
         <code>Node.js</code> <code>NestJS</code> <code>TypeScript</code> <code>React</code> <code>PostgreSQL</code> <code>MongoDB</code> <code>Docker</code>
@@ -126,7 +121,7 @@ Desenvolvedor focado na construção de **APIs REST**, **aplicações web** e **
     <td width="50%" valign="top">
       <h4>Dados de Saúde Pública · CAPS / SUS</h4>
       <sub>Atuação atual &amp; TCC</sub>
-      <p>Digitalização de formulários ambulatoriais pré-RAAS/BPA, estruturação de bases de dados da rede pública de saúde e governança orientada à LGPD.</p>
+      <p>Estruturação e modelagem de bases de dados ambulatoriais do SUS (RAAS/BPA) para a rede pública de saúde, com arquitetura voltada à segurança da informação e conformidade com a LGPD.</p>
       <p>
         <code>Ciência de Dados</code> <code>SQL</code> <code>Python</code> <code>LGPD</code> <code>SUS</code>
       </p>
@@ -135,7 +130,7 @@ Desenvolvedor focado na construção de **APIs REST**, **aplicações web** e **
   <tr>
     <td width="50%" valign="top">
       <h4>clone-tabnews-ia</h4>
-      <sub>Projeto público · curso.dev</sub>
+      <sub>Projeto público · curso.dev/ia</sub>
       <p>Implementação do TabNews explorando engenharia de software moderna com desenvolvimento assistido por agentes de IA.</p>
       <p>
         <code>IA Aplicada</code> <code>Agentes</code> <code>Web</code>
