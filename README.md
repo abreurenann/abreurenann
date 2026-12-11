@@ -13,8 +13,3 @@
   </a>
   <img src="https://img.shields.io/badge/Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-IF%20Sudeste%20MG-0284C7?style=for-the-badge&labelColor=0F172A" alt="Ciência da Computação IF Sudeste MG" />
 </p>
-
-<!-- Divisória Degradê -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0284C7,100:0D1117&height=3" alt="Divisória" />
-</p>
